@@ -1,10 +1,5 @@
 # RealtimeVoice Wiki (English)
 
-> GitHub Wiki draft (English)
->
-> This document can be used directly as a GitHub Wiki home page or subpage content.
-
----
 
 ## 1. Overview
 
