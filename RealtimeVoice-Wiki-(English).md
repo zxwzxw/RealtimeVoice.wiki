@@ -265,22 +265,4 @@ The TTS stream is `24000 Hz`, mono, int16 little-endian — exactly what `Begin 
 | Responds too slowly | Lower `Config → ASR End Smooth Window (ms)` toward 600. |
 | DeepSeek not replying | Check `API Key`, `Endpoint`, and network; verify `LLM Provider = DeepSeek`. |
 
----
 
-## 12. Related Docs
-
-- `Docs/BlueprintGuide.md` (bilingual quick reference)
-- `Docs/UMG.md` (chat widget details)
-- `Docs/MetaHumanIntegration.md` (lip-sync wiring)
-- `Docs/CppGuide.md` (C++ usage)
-
----
-
-## 13. Suggested GitHub Wiki Page Split
-
-- `Home` (condensed overview)
-- `Blueprint Quick Start`
-- `Parameter Reference`
-- `UMG Chat Widget`
-- `MetaHuman Integration`
-- `Troubleshooting`
