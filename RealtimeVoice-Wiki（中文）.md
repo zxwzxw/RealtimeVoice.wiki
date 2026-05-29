@@ -265,22 +265,4 @@ TTS 流为 `24000 Hz`、单声道、int16 小端，正好是 `Begin Audio Stream
 | 反应太慢 | 把 `Config → ASR End Smooth Window (ms)` 调到 600。 |
 | DeepSeek 不回复 | 检查 `API Key`、`Endpoint`、网络；确认 `LLM Provider = DeepSeek`。 |
 
----
 
-## 12. 相关文档
-
-- `Docs/BlueprintGuide.md`（中英对照快速参考）
-- `Docs/UMG.md`（聊天 Widget 细节）
-- `Docs/MetaHumanIntegration.md`（口型联动连线）
-- `Docs/CppGuide.md`（C++ 用法）
-
----
-
-## 13. Wiki 页面拆分建议
-
-- `Home`（精简概览）
-- `Blueprint Quick Start`
-- `Parameter Reference`
-- `UMG Chat Widget`
-- `MetaHuman Integration`
-- `Troubleshooting`
