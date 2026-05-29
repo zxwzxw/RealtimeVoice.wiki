@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-`RealtimeVoice` is a UE 5.6 plugin for end-to-end realtime voice dialog powered by Volcengine (Doubao). It captures the microphone, streams it for ASR, generates a reply with an LLM, and plays back TTS — all blueprint-friendly.
+`RealtimeVoice` is a UE 5.6+ plugin for end-to-end realtime voice dialog powered by Volcengine (Doubao). It captures the microphone, streams it for ASR, generates a reply with an LLM, and plays back TTS — all blueprint-friendly.
 
 Core capabilities:
 
@@ -25,7 +25,7 @@ Core capabilities:
 
 ## 2. Requirements
 
-- Unreal Engine `5.6`
+- Unreal Engine `5.6+`
 - Target platform `Win64`
 - Bundled dependency plugin: `AudioCapture` (enabled automatically)
 - A Volcengine **App ID** and **Access Key** for the "End-to-End Realtime Voice (端到端大模型)" service
